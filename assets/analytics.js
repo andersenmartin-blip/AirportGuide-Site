@@ -6,7 +6,7 @@
     const CONSENT_AGE = 180 * 24 * 60 * 60 * 1000;
     const production = ['airportguideapp.com', 'www.airportguideapp.com'].includes(location.hostname);
     const campaignKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
-    const eventNames = new Set(['flight_search_started', 'flight_search_success', 'flight_search_failed', 'boarding_pass_read', 'share_flight', 'destination_guide_view', 'destination_guide_click', 'offer_impression', 'affiliate_click', 'outbound_click', 'click_esim', 'click_taxi', 'click_airhelp', 'click_tours']);
+    const eventNames = new Set(['flight_search_started', 'flight_search_success', 'flight_search_failed', 'boarding_pass_read', 'share_flight', 'destination_guide_view', 'destination_guide_click', 'offer_impression', 'affiliate_click', 'outbound_click', 'click_esim', 'click_taxi', 'click_airhelp', 'click_tours', 'pwa_install_click', 'pwa_installed']);
     const campaign = {};
     new URL(location.href).searchParams.forEach((value, key) => {
         // Do not copy arbitrary query strings, click IDs, boarding-pass data or

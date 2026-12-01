@@ -1,12 +1,15 @@
-const CACHE_NAME = 'airportguide-v11';
+const CACHE_NAME = 'airportguide-v12';
 const CORE_ASSETS = [
   './',
   './index.html',
   './manifest.json',
+  './images/icon-192.png',
+  './images/icon-512.png',
   './tz-lookup.min.js',
   './assets/partner-links.js?v=20261122-wave2',
-  './assets/analytics.js?v=20261122-guides',
-  './assets/analytics.css?v=20261106-affiliates',
+  './assets/analytics.js?v=20261201-pwa',
+  './assets/analytics.css?v=20261201-pwa',
+  './assets/pwa-install.js?v=20261201-pwa',
   './assets/guide.css?v=20261122-guides',
   './guides/',
   './guides/dubai/',
