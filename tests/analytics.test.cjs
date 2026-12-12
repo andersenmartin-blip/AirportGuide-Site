@@ -167,6 +167,10 @@ test('all public pages use the same loader without an unconditional Google or Dr
         'guides/cancun/index.html',
         'guides/marrakech/index.html',
         'guides/antalya/index.html',
+        'guides/bali/index.html',
+        'guides/phuket/index.html',
+        'guides/lax/index.html',
+        'guides/hurghada/index.html',
         'about/index.html',
         'privacy/index.html'
     ]) {

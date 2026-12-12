@@ -15,6 +15,10 @@ const istanbulHtml = readFileSync(join(root, 'guides/istanbul/index.html'), 'utf
 const cancunHtml = readFileSync(join(root, 'guides/cancun/index.html'), 'utf8');
 const marrakechHtml = readFileSync(join(root, 'guides/marrakech/index.html'), 'utf8');
 const antalyaHtml = readFileSync(join(root, 'guides/antalya/index.html'), 'utf8');
+const baliHtml = readFileSync(join(root, 'guides/bali/index.html'), 'utf8');
+const phuketHtml = readFileSync(join(root, 'guides/phuket/index.html'), 'utf8');
+const laxHtml = readFileSync(join(root, 'guides/lax/index.html'), 'utf8');
+const hurghadaHtml = readFileSync(join(root, 'guides/hurghada/index.html'), 'utf8');
 const aboutHtml = readFileSync(join(root, 'about/index.html'), 'utf8');
 const privacyHtml = readFileSync(join(root, 'privacy/index.html'), 'utf8');
 const sitemapXml = readFileSync(join(root, 'sitemap.xml'), 'utf8');
@@ -94,6 +98,10 @@ function bootPopulateCard() {
             CUN: { city: 'Cancún', country: 'Mexico', lat: 21.04, lng: -86.88 },
             RAK: { city: 'Marrakech', country: 'Morocco', lat: 31.61, lng: -8.04 },
             AYT: { city: 'Antalya', country: 'Turkey', lat: 36.90, lng: 30.80 },
+            DPS: { city: 'Denpasar', country: 'Indonesia', lat: -8.75, lng: 115.17 },
+            HKT: { city: 'Phuket', country: 'Thailand', lat: 8.11, lng: 98.32 },
+            LAX: { city: 'Los Angeles', country: 'United States', lat: 33.94, lng: -118.41 },
+            HRG: { city: 'Hurghada', country: 'Egypt', lat: 27.18, lng: 33.80 },
             CPH: { city: 'Copenhagen', country: 'Denmark', lat: 55.61, lng: 12.65 }
         },
         getWeather() {},
@@ -271,6 +279,22 @@ test('dest=DXB context and resetSearch preserve campaign parameters while cleari
     window.applyDestinationContext('AYT');
     assert.equal(document.body.dataset.arrivalAirport, 'AYT');
     assert.match(getEl('searchSubtitle').textContent, /Antalya \(AYT\)/);
+
+    window.applyDestinationContext('DPS');
+    assert.equal(document.body.dataset.arrivalAirport, 'DPS');
+    assert.match(getEl('searchSubtitle').textContent, /Bali Ngurah Rai \(DPS\)/);
+
+    window.applyDestinationContext('HKT');
+    assert.equal(document.body.dataset.arrivalAirport, 'HKT');
+    assert.match(getEl('searchSubtitle').textContent, /Phuket \(HKT\)/);
+
+    window.applyDestinationContext('LAX');
+    assert.equal(document.body.dataset.arrivalAirport, 'LAX');
+    assert.match(getEl('searchSubtitle').textContent, /Los Angeles \(LAX\)/);
+
+    window.applyDestinationContext('HRG');
+    assert.equal(document.body.dataset.arrivalAirport, 'HRG');
+    assert.match(getEl('searchSubtitle').textContent, /Hurghada \(HRG\)/);
 });
 
 test('Dubai guide embedded flight form normalizes flight numbers and preserves Google Ads campaign params', () => {
@@ -319,7 +343,7 @@ test('Dubai guide, front page, footer, boarding pass copy and sitemap meet Googl
     assert.match(indexHtml, /id="frontDubaiGuide"[^>]*href="\/guides\/dubai\/"[^>]*data-guide-link[^>]*data-placement="search"/);
     assert.match(indexHtml, /Processed 100% locally in your browser/);
 
-    // Footer links (Arrival Guides + About + Privacy) across all 12 public pages
+    // Footer links (Arrival Guides + About + Privacy) across all 16 public pages
     for (const html of [
         indexHtml,
         guidesHubHtml,
@@ -331,15 +355,20 @@ test('Dubai guide, front page, footer, boarding pass copy and sitemap meet Googl
         cancunHtml,
         marrakechHtml,
         antalyaHtml,
+        baliHtml,
+        phuketHtml,
+        laxHtml,
+        hurghadaHtml,
         aboutHtml,
         privacyHtml
     ]) {
         assert.match(html, /href="\/guides\/"/);
         assert.match(html, /href="\/about\/"/);
         assert.match(html, /href="\/privacy\/"/);
+        assert.match(html, /property="og:image"/);
     }
 
-    // Sitemap includes all canonical public URLs
+    // Sitemap includes all canonical public URLs (16 total)
     for (const url of [
         'https://airportguideapp.com/',
         'https://airportguideapp.com/guides/',
@@ -351,6 +380,10 @@ test('Dubai guide, front page, footer, boarding pass copy and sitemap meet Googl
         'https://airportguideapp.com/guides/cancun/',
         'https://airportguideapp.com/guides/marrakech/',
         'https://airportguideapp.com/guides/antalya/',
+        'https://airportguideapp.com/guides/bali/',
+        'https://airportguideapp.com/guides/phuket/',
+        'https://airportguideapp.com/guides/lax/',
+        'https://airportguideapp.com/guides/hurghada/',
         'https://airportguideapp.com/about/',
         'https://airportguideapp.com/privacy/'
     ]) {
@@ -369,15 +402,19 @@ test('all destination airport arrivals surface the matching arrival guide and ta
         ['SAW', '/guides/istanbul/', 'istanbul', 'Arriving at Istanbul Sabiha Gökçen (SAW)?', 'Turkey eSIM for Istanbul Arrival', 'SAW Transfer to Central Istanbul'],
         ['CUN', '/guides/cancun/', 'cancun', 'Arriving at Cancún (CUN)?', 'Mexico eSIM for Cancún Arrival', 'CUN Transfer to Your Resort'],
         ['RAK', '/guides/marrakech/', 'marrakech', 'Arriving at Marrakech (RAK)?', 'Morocco eSIM for Marrakech Arrival', 'RAK Transfer to Your Riad or Hotel'],
-        ['AYT', '/guides/antalya/', 'antalya', 'Arriving at Antalya (AYT)?', 'Turkey eSIM for Antalya Arrival', 'AYT Resort Transfer (Lara/Belek/Side)']
+        ['AYT', '/guides/antalya/', 'antalya', 'Arriving at Antalya (AYT)?', 'Turkey eSIM for Antalya Arrival', 'AYT Resort Transfer (Lara/Belek/Side)'],
+        ['DPS', '/guides/bali/', 'bali', 'Arriving in Bali (DPS)?', 'Indonesia eSIM for Bali Arrival', 'Bali (DPS) Transfer to Your Hotel or Villa'],
+        ['HKT', '/guides/phuket/', 'phuket', 'Arriving at Phuket (HKT)?', 'Thailand eSIM for Phuket Arrival', 'Phuket (HKT) Beach Resort Transfer'],
+        ['LAX', '/guides/lax/', 'lax', 'Arriving at Los Angeles (LAX)?', 'US eSIM for Los Angeles Arrival', 'LAX Curbside Transfer to Your Hotel'],
+        ['HRG', '/guides/hurghada/', 'hurghada', 'Arriving at Hurghada (HRG)?', 'Egypt eSIM for Hurghada Arrival', 'HRG Transfer to Your Red Sea Resort']
     ]) {
         populateCard({
             flight_number: 'BA99',
             airline_iata: 'BA',
             dep_iata: 'LHR',
             arr_iata: arrIata,
-            departure_time: '2026-11-22 10:00',
-            arrival_time: '2026-11-22 16:00',
+            departure_time: '2026-12-12 10:00',
+            arrival_time: '2026-12-12 16:00',
             terminal: '5',
             gate: 'B1',
             arr_gate: '12',
@@ -399,8 +436,8 @@ test('all destination airport arrivals surface the matching arrival guide and ta
         airline_iata: 'SK',
         dep_iata: 'CPH',
         arr_iata: 'LHR',
-        departure_time: '2026-11-22 08:00',
-        arrival_time: '2026-11-22 09:10',
+        departure_time: '2026-12-12 08:00',
+        arrival_time: '2026-12-12 09:10',
         terminal: '3',
         gate: 'C10',
         arr_gate: 'A4',
@@ -411,17 +448,33 @@ test('all destination airport arrivals surface the matching arrival guide and ta
     assert.equal(getEl('arrivalGuide').classList.contains('hidden'), true);
 });
 
-test('guides hub and destination guides keep valid canonicals, verified deep links and flight forms', () => {
+test('all 12 arrival guides carry tight SEO titles, Article+Breadcrumb+FAQPage JSON-LD, verified deep links, and flight forms', () => {
     for (const [html, canonical, formId, inputId, errorId, sampleInput, normalizedFlight, expectedDest, airaloPath, kiwitaxiPath, placement] of [
+        [dubaiHtml, 'https://airportguideapp.com/guides/dubai/', 'dxbFlightForm', 'dxbFlightInput', 'dxbFlightError', ' ek 002 ', 'EK2', 'DXB', 'KB66v9', 'RyxrAcPa', 'dubai_guide'],
         [jfkHtml, 'https://airportguideapp.com/guides/jfk/', 'jfkFlightForm', 'jfkFlightInput', 'jfkFlightError', ' ba 0175 ', 'BA175', 'JFK', 'Jknr97', '1hDpZYlL', 'jfk_guide'],
         [bangkokHtml, 'https://airportguideapp.com/guides/bangkok/', 'bkkFlightForm', 'bkkFlightInput', 'bkkFlightError', ' tg 0911 ', 'TG911', 'BKK', 'B5gXNW', 'yBxchSrN', 'bangkok_guide'],
         [tokyoHtml, 'https://airportguideapp.com/guides/tokyo/', 'tokyoFlightForm', 'tokyoFlightInput', 'tokyoFlightError', ' ba 007 ', 'BA7', 'TYO', '0GqJgE', 'tjgnYPpx', 'tokyo_guide'],
         [istanbulHtml, 'https://airportguideapp.com/guides/istanbul/', 'istanbulFlightForm', 'istanbulFlightInput', 'istanbulFlightError', ' tk 01980 ', 'TK1980', 'IST', 'n4M1q9', 'Rz0XEDHl', 'istanbul_guide'],
         [cancunHtml, 'https://airportguideapp.com/guides/cancun/', 'cancunFlightForm', 'cancunFlightInput', 'cancunFlightError', ' ba 02203 ', 'BA2203', 'CUN', 'GbWjP9', 'egoulI9f', 'cancun_guide'],
         [marrakechHtml, 'https://airportguideapp.com/guides/marrakech/', 'marrakechFlightForm', 'marrakechFlightInput', 'marrakechFlightError', ' ba 02662 ', 'BA2662', 'RAK', 'Jknre7', '48Erupjb', 'marrakech_guide'],
-        [antalyaHtml, 'https://airportguideapp.com/guides/antalya/', 'antalyaFlightForm', 'antalyaFlightInput', 'antalyaFlightError', ' ba 02774 ', 'BA2774', 'AYT', 'n4M1q9', 'PIKhZZGL', 'antalya_guide']
+        [antalyaHtml, 'https://airportguideapp.com/guides/antalya/', 'antalyaFlightForm', 'antalyaFlightInput', 'antalyaFlightError', ' ba 02774 ', 'BA2774', 'AYT', 'n4M1q9', 'PIKhZZGL', 'antalya_guide'],
+        [baliHtml, 'https://airportguideapp.com/guides/bali/', 'baliFlightForm', 'baliFlightInput', 'baliFlightError', ' sq 0938 ', 'SQ938', 'DPS', '2RKYkg', 'dUq07Ia1', 'bali_guide'],
+        [phuketHtml, 'https://airportguideapp.com/guides/phuket/', 'phuketFlightForm', 'phuketFlightInput', 'phuketFlightError', ' ek 0378 ', 'EK378', 'HKT', 'B5gXNW', 'dUq07Ia1', 'phuket_guide'],
+        [laxHtml, 'https://airportguideapp.com/guides/lax/', 'laxFlightForm', 'laxFlightInput', 'laxFlightError', ' ba 0269 ', 'BA269', 'LAX', 'Jknr97', 'dUq07Ia1', 'lax_guide'],
+        [hurghadaHtml, 'https://airportguideapp.com/guides/hurghada/', 'hurghadaFlightForm', 'hurghadaFlightInput', 'hurghadaFlightError', ' ba 02554 ', 'BA2554', 'HRG', '2RKYkg', 'dUq07Ia1', 'hurghada_guide']
     ]) {
         assert.ok(html.includes(`<link rel="canonical" href="${canonical}">`), canonical);
+        const titleText = html.match(/<title>(.*?)<\/title>/)[1].replace(/&amp;/g, '&');
+        assert.ok(titleText.length <= 70, `${canonical} title too long (${titleText.length}): ${titleText}`);
+
+        const ldMatch = html.match(/<script type="application\/ld\+json">\s*([\s\S]*?)\s*<\/script>/);
+        assert.ok(ldMatch, canonical);
+        const ld = JSON.parse(ldMatch[1]);
+        const types = (ld['@graph'] || []).map(node => node['@type']);
+        assert.deepEqual(types, ['Article', 'BreadcrumbList', 'FAQPage'], canonical);
+        assert.equal(ld['@graph'][2].mainEntity.length, 4, canonical);
+        assert.equal(ld['@graph'][0].dateModified, '2026-12-12', canonical);
+
         assert.match(html, new RegExp(`href="https://airalo\\.pxf\\.io/${airaloPath}"[^>]*data-provider="airalo"[^>]*data-placement="${placement}"`));
         assert.match(html, new RegExp(`href="https://kiwitaxi\\.tpo\\.mx/${kiwitaxiPath}"[^>]*data-provider="kiwitaxi"[^>]*data-placement="${placement}"`));
 
@@ -455,7 +508,11 @@ test('guides hub and destination guides keep valid canonicals, verified deep lin
         '/guides/istanbul/',
         '/guides/cancun/',
         '/guides/marrakech/',
-        '/guides/antalya/'
+        '/guides/antalya/',
+        '/guides/bali/',
+        '/guides/phuket/',
+        '/guides/lax/',
+        '/guides/hurghada/'
     ]) {
         assert.ok(guidesHubHtml.includes(`href="${path}"`), path);
     }

@@ -26,13 +26,16 @@
         SAW: Object.freeze({ airalo: 'https://airalo.pxf.io/n4M1q9', kiwitaxi: 'https://kiwitaxi.tpo.mx/AucFbVx4' }),
         CUN: Object.freeze({ airalo: 'https://airalo.pxf.io/GbWjP9', kiwitaxi: 'https://kiwitaxi.tpo.mx/egoulI9f' }),
         RAK: Object.freeze({ airalo: 'https://airalo.pxf.io/Jknre7', kiwitaxi: 'https://kiwitaxi.tpo.mx/48Erupjb' }),
-        AYT: Object.freeze({ airalo: 'https://airalo.pxf.io/n4M1q9', kiwitaxi: 'https://kiwitaxi.tpo.mx/PIKhZZGL' })
+        AYT: Object.freeze({ airalo: 'https://airalo.pxf.io/n4M1q9', kiwitaxi: 'https://kiwitaxi.tpo.mx/PIKhZZGL' }),
+        HKT: Object.freeze({ airalo: 'https://airalo.pxf.io/B5gXNW' }),
+        LAX: Object.freeze({ airalo: 'https://airalo.pxf.io/Jknr97' })
     });
 
     function subId(context = {}) {
         const placement = [
             'dubai_guide', 'jfk_guide', 'bangkok_guide', 'tokyo_guide',
             'istanbul_guide', 'cancun_guide', 'marrakech_guide', 'antalya_guide',
+            'bali_guide', 'phuket_guide', 'lax_guide', 'hurghada_guide',
             'guides_hub', 'flight_result'
         ].includes(context.placement) ? context.placement : 'site';
         const airport = /^[A-Z]{3}$/.test(context.airport || '') ? context.airport.toLowerCase() : 'general';

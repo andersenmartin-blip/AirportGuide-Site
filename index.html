@@ -7,6 +7,8 @@
     <title>Live Flight Status &amp; Tracker | Check Gates &amp; Delays</title>
     <meta name="description" content="Track live flight status, gates and delays by flight number or boarding pass. Boarding passes are read privately on your device.">
     <link rel="canonical" href="https://airportguideapp.com/">
+    <meta property="og:image" content="https://airportguideapp.com/images/icon-512.png">
+    <meta name="twitter:card" content="summary">
     <meta name="google-site-verification" content="1sqCeptYRH1IGlkWuK7RaCwnfX0Af4GbdNxawvHHQSk" />
     <meta name="keywords" content="flight status, live flight tracker, check flight delay, gate number, airport departures">
 
@@ -22,8 +24,8 @@
     <script src="tz-lookup.min.js"></script>
     <link rel="stylesheet" href="/assets/analytics.css?v=20261201-pwa">
     <script src="/assets/analytics.js?v=20261201-pwa" defer></script>
-    <script src="/assets/partner-links.js?v=20261122-wave2" defer></script>
-    <script src="/assets/pwa-install.js?v=20261201-pwa" defer></script>
+    <script src="/assets/partner-links.js?v=20261212-wave3" defer></script>
+    <script src="/assets/pwa-install.js?v=20261212-wave3" defer></script>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
         body {
@@ -179,7 +181,7 @@
         <div class="mt-8 w-full space-y-2.5">
             <div class="flex items-center justify-between px-1">
                 <span class="text-[10px] font-bold uppercase tracking-widest text-slate-500">Airport Arrival Guides</span>
-                <a href="/guides/" data-guide-link data-guide="hub" data-placement="search" class="text-[11px] font-bold text-indigo-300 hover:text-indigo-200">All 8 guides →</a>
+                <a href="/guides/" data-guide-link data-guide="hub" data-placement="search" class="text-[11px] font-bold text-indigo-300 hover:text-indigo-200">All 12 guides →</a>
             </div>
             <a id="frontDubaiGuide" href="/guides/dubai/" data-guide-link data-placement="search" data-guide="dubai" class="flex w-full items-center gap-3.5 rounded-2xl border border-indigo-500/25 bg-indigo-950/25 px-4 py-3.5 text-left transition-all hover:border-indigo-400/50 hover:bg-indigo-950/45 group">
                 <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-indigo-500/15 text-lg text-indigo-300">
@@ -223,9 +225,25 @@
                     <span class="block text-xs font-bold text-slate-100">Antalya · AYT</span>
                     <span class="mt-0.5 block text-[10px] text-slate-400">T1 tram, T2 &amp; coast</span>
                 </a>
+                <a href="/guides/bali/" data-guide-link data-guide="bali" data-placement="search" class="rounded-xl border border-white/10 bg-white/[0.03] px-3 py-2.5 text-left transition-colors hover:border-indigo-400/45 hover:bg-indigo-950/35">
+                    <span class="block text-xs font-bold text-slate-100">Bali · DPS</span>
+                    <span class="mt-0.5 block text-[10px] text-slate-400">Grab, levy &amp; eSIM</span>
+                </a>
+                <a href="/guides/phuket/" data-guide-link data-guide="phuket" data-placement="search" class="rounded-xl border border-white/10 bg-white/[0.03] px-3 py-2.5 text-left transition-colors hover:border-indigo-400/45 hover:bg-indigo-950/35">
+                    <span class="block text-xs font-bold text-slate-100">Phuket · HKT</span>
+                    <span class="mt-0.5 block text-[10px] text-slate-400">Smart Bus &amp; beaches</span>
+                </a>
+                <a href="/guides/lax/" data-guide-link data-guide="lax" data-placement="search" class="rounded-xl border border-white/10 bg-white/[0.03] px-3 py-2.5 text-left transition-colors hover:border-indigo-400/45 hover:bg-indigo-950/35">
+                    <span class="block text-xs font-bold text-slate-100">Los Angeles · LAX</span>
+                    <span class="mt-0.5 block text-[10px] text-slate-400">LAX-it, FlyAway &amp; eSIM</span>
+                </a>
+                <a href="/guides/hurghada/" data-guide-link data-guide="hurghada" data-placement="search" class="rounded-xl border border-white/10 bg-white/[0.03] px-3 py-2.5 text-left transition-colors hover:border-indigo-400/45 hover:bg-indigo-950/35">
+                    <span class="block text-xs font-bold text-slate-100">Hurghada · HRG</span>
+                    <span class="mt-0.5 block text-[10px] text-slate-400">$30 visa, Uber &amp; resorts</span>
+                </a>
                 <a href="/guides/" data-guide-link data-guide="hub" data-placement="search" class="rounded-xl border border-indigo-500/20 bg-indigo-950/20 px-3 py-2.5 text-left transition-colors hover:border-indigo-400/45 hover:bg-indigo-950/40">
                     <span class="block text-xs font-bold text-indigo-300">Guides Hub →</span>
-                    <span class="mt-0.5 block text-[10px] text-slate-400">All 8 airports &amp; FAQs</span>
+                    <span class="mt-0.5 block text-[10px] text-slate-400">All 12 airports &amp; FAQs</span>
                 </a>
             </div>
         </div>
@@ -238,7 +256,7 @@
                     </span>
                     <span class="min-w-0">
                         <span class="block text-xs font-bold text-slate-100">Save Airport Guide to Home Screen</span>
-                        <span class="mt-0.5 block text-[11px] text-slate-400">1-tap flight lookups &amp; offline access to all 8 arrival guides</span>
+                        <span class="mt-0.5 block text-[11px] text-slate-400">1-tap flight lookups &amp; offline access to all 12 arrival guides</span>
                     </span>
                 </span>
                 <span class="shrink-0 rounded-full border border-indigo-400/30 bg-indigo-500/15 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-indigo-200 group-hover:bg-indigo-500/25">Install</span>
@@ -995,6 +1013,30 @@
                     badge: 'Antalya (AYT) · Live Arrival Tracker',
                     subtitle: 'Flying to Antalya (AYT)? Enter your flight number for live Terminal 1–2, gate & delay status.',
                     placeholder: 'E.g. BA2774, EZY8941 or XQ505'
+                },
+                DPS: {
+                    airport: 'DPS',
+                    badge: 'Bali (DPS) · Live Arrival Tracker',
+                    subtitle: 'Flying to Bali Ngurah Rai (DPS)? Enter your flight number for live terminal, gate & delay status.',
+                    placeholder: 'E.g. SQ938, QR962 or EK368'
+                },
+                HKT: {
+                    airport: 'HKT',
+                    badge: 'Phuket (HKT) · Live Arrival Tracker',
+                    subtitle: 'Flying to Phuket (HKT)? Enter your flight number for live terminal, gate & delay status.',
+                    placeholder: 'E.g. EK378, QR840 or SQ726'
+                },
+                LAX: {
+                    airport: 'LAX',
+                    badge: 'Los Angeles (LAX) · Live Arrival Tracker',
+                    subtitle: 'Flying to Los Angeles (LAX)? Enter your flight number for live TBIT/Terminal 1–8 gate & delay status.',
+                    placeholder: 'E.g. BA269, VS7 or SK931'
+                },
+                HRG: {
+                    airport: 'HRG',
+                    badge: 'Hurghada (HRG) · Live Arrival Tracker',
+                    subtitle: 'Flying to Hurghada (HRG)? Enter your flight number for live Terminal 1–2, gate & delay status.',
+                    placeholder: 'E.g. EZY8883, BA2554 or TOM742'
                 }
             };
             const ctx = DEST_CONTEXT[code];
@@ -1470,6 +1512,62 @@
                     taxiBadge: 'AYT · Fixed quote',
                     taxiDesc: 'Terminal 2 has no direct tram stop and Belek, Side and Alanya sit 45–120 minutes away. Compare an upfront fixed-price resort transfer.',
                     taxiCta: 'See fixed Antalya transfer prices'
+                },
+                DPS: {
+                    guide: 'bali',
+                    href: '/guides/bali/',
+                    title: 'Arriving in Bali (DPS)?',
+                    subtitle: 'Grab Lounge, IDR 150k tourist levy & Indonesia eSIM.',
+                    esimTitle: 'Indonesia eSIM for Bali Arrival',
+                    esimBadge: 'DPS · Indonesia Data',
+                    esimDesc: 'Stay connected outside Ngurah Rai Arrivals for Grab pickups, Love Bali QR vouchers and villa WhatsApp directions across Kuta, Seminyak, Canggu and Ubud.',
+                    esimCta: 'Check Indonesia eSIM plans',
+                    taxiTitle: 'Bali (DPS) Transfer to Your Hotel or Villa',
+                    taxiBadge: 'DPS · Fixed quote',
+                    taxiDesc: 'Skip arrival hall taxi touts and the ~400 m Grab Lounge walk with heavy bags or surfboards — pre-book an upfront fixed-price Bali pickup.',
+                    taxiCta: 'See fixed Bali transfer prices'
+                },
+                HKT: {
+                    guide: 'phuket',
+                    href: '/guides/phuket/',
+                    title: 'Arriving at Phuket (HKT)?',
+                    subtitle: '100 THB Smart Bus at Domestic Exit 3, Grab & Thailand eSIM.',
+                    esimTitle: 'Thailand eSIM for Phuket Arrival',
+                    esimBadge: 'HKT · Thailand Data',
+                    esimDesc: 'Keep mobile data ready at Phuket Arrivals for Grab pickups, live Smart Bus stops and hotel directions in Thai script.',
+                    esimCta: 'Check Thailand eSIM plans',
+                    taxiTitle: 'Phuket (HKT) Beach Resort Transfer',
+                    taxiBadge: 'HKT · Fixed quote',
+                    taxiDesc: 'Phuket has no airport train and Patong, Karon or Kata sit 55–120 min away by road. Compare upfront fixed-price vehicle pickups from Arrivals.',
+                    taxiCta: 'See fixed Phuket transfer prices'
+                },
+                LAX: {
+                    guide: 'lax',
+                    href: '/guides/lax/',
+                    title: 'Arriving at Los Angeles (LAX)?',
+                    subtitle: 'LAX-it rideshare shuttle, $15 FlyAway Bus & US eSIM.',
+                    esimTitle: 'US eSIM for Los Angeles Arrival',
+                    esimBadge: 'LAX · US Data',
+                    esimDesc: 'Terminal Wi-Fi fades on outdoor shuttle islands and the LAX-it lot — keep US data active for Uber/Lyft requests, FlyAway mobile tickets and maps.',
+                    esimCta: 'Check US eSIM plans',
+                    taxiTitle: 'LAX Curbside Transfer to Your Hotel',
+                    taxiBadge: 'LAX · Fixed quote',
+                    taxiDesc: 'SkyLink People Mover is still in testing, so standard Uber/Lyft requires taking the LAX-it bus. Book a licensed curbside pickup straight from your terminal.',
+                    taxiCta: 'See fixed LAX transfer prices'
+                },
+                HRG: {
+                    guide: 'hurghada',
+                    href: '/guides/hurghada/',
+                    title: 'Arriving at Hurghada (HRG)?',
+                    subtitle: 'Terminals 1–2, $30 Visa kiosk, Uber vs. transfers & Egypt eSIM.',
+                    esimTitle: 'Egypt eSIM for Hurghada Arrival',
+                    esimBadge: 'HRG · Egypt Data',
+                    esimDesc: 'Airport Wi-Fi is limited at HRG Arrivals and standard EU/UK roaming is costly — prepare an Egypt eSIM before flying for Uber and resort WhatsApp.',
+                    esimCta: 'Check Egypt eSIM plans',
+                    taxiTitle: 'HRG Transfer to Your Red Sea Resort',
+                    taxiBadge: 'HRG · Fixed quote',
+                    taxiDesc: 'Local airport cabs do not run meters and Terminals 1 & 2 sit ~1.5 km apart. Pre-book an upfront transfer to Hurghada, El Gouna, Makadi or Soma Bay.',
+                    taxiCta: 'See fixed Hurghada transfer prices'
                 }
             };
             const guideInfo = ARRIVAL_GUIDES[f.arr_iata];

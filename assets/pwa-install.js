@@ -103,7 +103,7 @@
                 '<li><span class="ag-pwa-num">2</span><span>Scroll down and tap <strong>Add to Home Screen</strong>, then tap <strong>Add</strong>.</span></li>';
         } else {
             titleEl.textContent = 'Save Airport Guide to Home Screen';
-            leadEl.textContent = 'Open Airport Guide like an app with offline access to all 8 airport arrival guides.';
+            leadEl.textContent = 'Open Airport Guide like an app with offline access to all 12 airport arrival guides.';
             stepsEl.innerHTML =
                 '<li><span class="ag-pwa-num">1</span><span>Open your browser menu (<strong>&#8942;</strong> or <strong>&#8943;</strong>) in the address bar or toolbar.</span></li>' +
                 '<li><span class="ag-pwa-num">2</span><span>Select <strong>Install app</strong> or <strong>Add to Home Screen</strong>.</span></li>';

@@ -185,6 +185,10 @@ test('all destination airport guides resolve exact verified deep links with guid
         ['CUN', 'cancun_guide', '/GbWjP9', '/egoulI9f', 'ag_cancun_guide_cun_other'],
         ['RAK', 'marrakech_guide', '/Jknre7', '/48Erupjb', 'ag_marrakech_guide_rak_other'],
         ['AYT', 'antalya_guide', '/n4M1q9', '/PIKhZZGL', 'ag_antalya_guide_ayt_other'],
+        ['DPS', 'bali_guide', '/2RKYkg', '/dUq07Ia1', 'ag_bali_guide_dps_other'],
+        ['HKT', 'phuket_guide', '/B5gXNW', '/dUq07Ia1', 'ag_phuket_guide_hkt_other'],
+        ['LAX', 'lax_guide', '/Jknr97', '/dUq07Ia1', 'ag_lax_guide_lax_other'],
+        ['HRG', 'hurghada_guide', '/2RKYkg', '/dUq07Ia1', 'ag_hurghada_guide_hrg_other'],
         ['', 'guides_hub', '/2RKYkg', '/dUq07Ia1', 'ag_guides_hub_general_other'],
         ['MAD', 'flight_result', '/2RKYkg', '/dUq07Ia1', 'ag_flight_result_mad_other']
     ]) {
