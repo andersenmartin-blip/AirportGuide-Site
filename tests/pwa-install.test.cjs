@@ -202,7 +202,7 @@ test('manifest.json references valid existing 192x192 and 512x512 PNG icons', ()
   }
 });
 
-test('front page, guides hub, and all 12 arrival guides load pwa-install.js, manifest.json, and Save to Home Screen button', () => {
+test('front page, guides hub, and all 16 arrival guides load pwa-install.js, manifest.json, and Save to Home Screen button', () => {
   for (const path of [
     'index.html',
     'guides/index.html',
@@ -217,11 +217,15 @@ test('front page, guides hub, and all 12 arrival guides load pwa-install.js, man
     'guides/bali/index.html',
     'guides/phuket/index.html',
     'guides/lax/index.html',
-    'guides/hurghada/index.html'
+    'guides/hurghada/index.html',
+    'guides/punta-cana/index.html',
+    'guides/sharm-el-sheikh/index.html',
+    'guides/tenerife/index.html',
+    'guides/malaga/index.html'
   ]) {
     const html = readFileSync(join(root, path), 'utf8');
     assert.match(html, /rel="manifest"\s+href="\/manifest\.json"/, path);
-    assert.match(html, /src="\/assets\/pwa-install\.js\?v=20261212-wave3"/, path);
+    assert.match(html, /src="\/assets\/pwa-install\.js\?v=20261213-wave4"/, path);
     assert.match(html, /data-pwa-install/, path);
   }
 });

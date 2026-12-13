@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://airportguideapp.com/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://airportguideapp.com/guides/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://airportguideapp.com/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://airportguideapp.com/guides/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://airportguideapp.com/guides/dubai/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://airportguideapp.com/guides/jfk/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://airportguideapp.com/guides/bangkok/</loc><lastmod>2026-12-12</lastmod></url>
@@ -14,6 +14,10 @@
   <url><loc>https://airportguideapp.com/guides/phuket/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://airportguideapp.com/guides/lax/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://airportguideapp.com/guides/hurghada/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://airportguideapp.com/about/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://airportguideapp.com/guides/punta-cana/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://airportguideapp.com/guides/sharm-el-sheikh/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://airportguideapp.com/guides/tenerife/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://airportguideapp.com/guides/malaga/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://airportguideapp.com/about/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://airportguideapp.com/privacy/</loc><lastmod>2026-12-12</lastmod></url>
 </urlset>

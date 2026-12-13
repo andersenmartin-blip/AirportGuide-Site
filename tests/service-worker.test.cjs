@@ -54,7 +54,11 @@ test('the Dubai and new airport guides cannot overwrite the flight-search page i
         '/guides/bali/',
         '/guides/phuket/',
         '/guides/lax/',
-        '/guides/hurghada/'
+        '/guides/hurghada/',
+        '/guides/punta-cana/',
+        '/guides/sharm-el-sheikh/',
+        '/guides/tenerife/',
+        '/guides/malaga/'
     ];
     await sw.request('/?flight=SK943');
     for (const guidePath of guidePaths) {

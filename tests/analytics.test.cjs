@@ -171,6 +171,10 @@ test('all public pages use the same loader without an unconditional Google or Dr
         'guides/phuket/index.html',
         'guides/lax/index.html',
         'guides/hurghada/index.html',
+        'guides/punta-cana/index.html',
+        'guides/sharm-el-sheikh/index.html',
+        'guides/tenerife/index.html',
+        'guides/malaga/index.html',
         'about/index.html',
         'privacy/index.html'
     ]) {

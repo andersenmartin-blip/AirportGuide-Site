@@ -24,8 +24,8 @@
     <script src="tz-lookup.min.js"></script>
     <link rel="stylesheet" href="/assets/analytics.css?v=20261201-pwa">
     <script src="/assets/analytics.js?v=20261201-pwa" defer></script>
-    <script src="/assets/partner-links.js?v=20261212-wave3" defer></script>
-    <script src="/assets/pwa-install.js?v=20261212-wave3" defer></script>
+    <script src="/assets/partner-links.js?v=20261213-wave4" defer></script>
+    <script src="/assets/pwa-install.js?v=20261213-wave4" defer></script>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
         body {
@@ -181,7 +181,7 @@
         <div class="mt-8 w-full space-y-2.5">
             <div class="flex items-center justify-between px-1">
                 <span class="text-[10px] font-bold uppercase tracking-widest text-slate-500">Airport Arrival Guides</span>
-                <a href="/guides/" data-guide-link data-guide="hub" data-placement="search" class="text-[11px] font-bold text-indigo-300 hover:text-indigo-200">All 12 guides →</a>
+                <a href="/guides/" data-guide-link data-guide="hub" data-placement="search" class="text-[11px] font-bold text-indigo-300 hover:text-indigo-200">All 16 guides →</a>
             </div>
             <a id="frontDubaiGuide" href="/guides/dubai/" data-guide-link data-placement="search" data-guide="dubai" class="flex w-full items-center gap-3.5 rounded-2xl border border-indigo-500/25 bg-indigo-950/25 px-4 py-3.5 text-left transition-all hover:border-indigo-400/50 hover:bg-indigo-950/45 group">
                 <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-indigo-500/15 text-lg text-indigo-300">
@@ -241,9 +241,25 @@
                     <span class="block text-xs font-bold text-slate-100">Hurghada · HRG</span>
                     <span class="mt-0.5 block text-[10px] text-slate-400">$30 visa, Uber &amp; resorts</span>
                 </a>
+                <a href="/guides/punta-cana/" data-guide-link data-guide="punta-cana" data-placement="search" class="rounded-xl border border-white/10 bg-white/[0.03] px-3 py-2.5 text-left transition-colors hover:border-indigo-400/45 hover:bg-indigo-950/35">
+                    <span class="block text-xs font-bold text-slate-100">Punta Cana · PUJ</span>
+                    <span class="mt-0.5 block text-[10px] text-slate-400">E-Ticket, Uber &amp; Bávaro</span>
+                </a>
+                <a href="/guides/sharm-el-sheikh/" data-guide-link data-guide="sharm-el-sheikh" data-placement="search" class="rounded-xl border border-white/10 bg-white/[0.03] px-3 py-2.5 text-left transition-colors hover:border-indigo-400/45 hover:bg-indigo-950/35">
+                    <span class="block text-xs font-bold text-slate-100">Sharm · SSH</span>
+                    <span class="mt-0.5 block text-[10px] text-slate-400">Sinai stamp &amp; taxis</span>
+                </a>
+                <a href="/guides/tenerife/" data-guide-link data-guide="tenerife" data-placement="search" class="rounded-xl border border-white/10 bg-white/[0.03] px-3 py-2.5 text-left transition-colors hover:border-indigo-400/45 hover:bg-indigo-950/35">
+                    <span class="block text-xs font-bold text-slate-100">Tenerife · TFS</span>
+                    <span class="mt-0.5 block text-[10px] text-slate-400">Bus 40/711 &amp; Costa Adeje</span>
+                </a>
+                <a href="/guides/malaga/" data-guide-link data-guide="malaga" data-placement="search" class="rounded-xl border border-white/10 bg-white/[0.03] px-3 py-2.5 text-left transition-colors hover:border-indigo-400/45 hover:bg-indigo-950/35">
+                    <span class="block text-xs font-bold text-slate-100">Málaga · AGP</span>
+                    <span class="mt-0.5 block text-[10px] text-slate-400">C1 train &amp; Marbella bus</span>
+                </a>
                 <a href="/guides/" data-guide-link data-guide="hub" data-placement="search" class="rounded-xl border border-indigo-500/20 bg-indigo-950/20 px-3 py-2.5 text-left transition-colors hover:border-indigo-400/45 hover:bg-indigo-950/40">
                     <span class="block text-xs font-bold text-indigo-300">Guides Hub →</span>
-                    <span class="mt-0.5 block text-[10px] text-slate-400">All 12 airports &amp; FAQs</span>
+                    <span class="mt-0.5 block text-[10px] text-slate-400">All 16 airports &amp; FAQs</span>
                 </a>
             </div>
         </div>
@@ -256,7 +272,7 @@
                     </span>
                     <span class="min-w-0">
                         <span class="block text-xs font-bold text-slate-100">Save Airport Guide to Home Screen</span>
-                        <span class="mt-0.5 block text-[11px] text-slate-400">1-tap flight lookups &amp; offline access to all 12 arrival guides</span>
+                        <span class="mt-0.5 block text-[11px] text-slate-400">1-tap flight lookups &amp; offline access to all 16 arrival guides</span>
                     </span>
                 </span>
                 <span class="shrink-0 rounded-full border border-indigo-400/30 bg-indigo-500/15 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-indigo-200 group-hover:bg-indigo-500/25">Install</span>
@@ -1037,6 +1053,30 @@
                     badge: 'Hurghada (HRG) · Live Arrival Tracker',
                     subtitle: 'Flying to Hurghada (HRG)? Enter your flight number for live Terminal 1–2, gate & delay status.',
                     placeholder: 'E.g. EZY8883, BA2554 or TOM742'
+                },
+                PUJ: {
+                    airport: 'PUJ',
+                    badge: 'Punta Cana (PUJ) · Live Arrival Tracker',
+                    subtitle: 'Flying to Punta Cana (PUJ)? Enter your flight number for Terminal A/B, gate & arrival timing.',
+                    placeholder: 'E.g. AA2525, BA2205 or DL1821'
+                },
+                SSH: {
+                    airport: 'SSH',
+                    badge: 'Sharm el-Sheikh (SSH) · Live Arrival Tracker',
+                    subtitle: 'Flying to Sharm el-Sheikh (SSH)? Enter your flight number for live gate, baggage & delay status.',
+                    placeholder: 'E.g. EZY8885, BA2556 or TK698'
+                },
+                TFS: {
+                    airport: 'TFS',
+                    badge: 'Tenerife South (TFS) · Live Arrival Tracker',
+                    subtitle: 'Flying to Tenerife South (TFS)? Enter your flight number for live arrivals, gate & belt updates.',
+                    placeholder: 'E.g. BA2730, EZY8703 or FR8124'
+                },
+                AGP: {
+                    airport: 'AGP',
+                    badge: 'Málaga (AGP) · Live Arrival Tracker',
+                    subtitle: 'Flying to Málaga (AGP)? Enter your flight number for live Terminal 3 gate, belt & delay status.',
+                    placeholder: 'E.g. BA2714, SK583 or FR8156'
                 }
             };
             const ctx = DEST_CONTEXT[code];
@@ -1568,6 +1608,62 @@
                     taxiBadge: 'HRG · Fixed quote',
                     taxiDesc: 'Local airport cabs do not run meters and Terminals 1 & 2 sit ~1.5 km apart. Pre-book an upfront transfer to Hurghada, El Gouna, Makadi or Soma Bay.',
                     taxiCta: 'See fixed Hurghada transfer prices'
+                },
+                PUJ: {
+                    guide: 'punta-cana',
+                    href: '/guides/punta-cana/',
+                    title: 'Arriving in Punta Cana (PUJ)?',
+                    subtitle: 'Free Dominican E-Ticket QR, Bávaro taxis vs. Uber & eSIM.',
+                    esimTitle: 'Dominican Republic eSIM for PUJ',
+                    esimBadge: 'PUJ · Caribbean Data',
+                    esimDesc: 'Keep mobile data working outside Terminals A and B to pull up your E-Ticket QR, coordinate Uber pickup spots and message resort drivers.',
+                    esimCta: 'Check Dominican Republic eSIM plans',
+                    taxiTitle: 'Punta Cana (PUJ) Resort Transfer',
+                    taxiBadge: 'PUJ · Fixed quote',
+                    taxiDesc: 'Walk past indoor arrival solicitors — compare upfront fixed-price private transfers directly to Bávaro, Cap Cana or Uvero Alto.',
+                    taxiCta: 'See fixed Punta Cana transfer prices'
+                },
+                SSH: {
+                    guide: 'sharm-el-sheikh',
+                    href: '/guides/sharm-el-sheikh/',
+                    title: 'Arriving in Sharm el-Sheikh (SSH)?',
+                    subtitle: 'Free Sinai Only stamp vs. $30 visa, no Uber & resort transfers.',
+                    esimTitle: 'Egypt eSIM for Sharm Arrival',
+                    esimBadge: 'SSH · Egypt Data',
+                    esimDesc: 'Standard UK/EU plans charge steep roaming fees in Egypt — install a travel eSIM before flying for hotel directions, WhatsApp and excursions.',
+                    esimCta: 'Check Egypt eSIM plans',
+                    taxiTitle: 'Sharm (SSH) Resort Transfer',
+                    taxiBadge: 'SSH · Fixed quote',
+                    taxiDesc: 'Uber does not operate in Sharm el-Sheikh and airport taxis lack meters. Book an upfront fixed pickup to Sharks Bay, Naama Bay or Nabq.',
+                    taxiCta: 'See fixed Sharm transfer prices'
+                },
+                TFS: {
+                    guide: 'tenerife',
+                    href: '/guides/tenerife/',
+                    title: 'Arriving at Tenerife South (TFS)?',
+                    subtitle: 'TITSA Bus 40 / Night Bus 711, metered taxis & Spain roaming.',
+                    esimTitle: 'Spain eSIM for Tenerife Arrival',
+                    esimBadge: 'TFS · Canary Islands Data',
+                    esimDesc: 'EU/EEA SIMs usually roam at home rates — UK, US and non-EU travellers can check Spain travel eSIMs for live TITSA bus times and Uber.',
+                    esimCta: 'Check Spain eSIM plans',
+                    taxiTitle: 'Tenerife South (TFS) Resort Transfer',
+                    taxiBadge: 'TFS · Fixed quote',
+                    taxiDesc: 'Skip airport taxi queues with family bags or golf gear — compare upfront fixed-price pickups to Los Cristianos, Costa Adeje and Los Gigantes.',
+                    taxiCta: 'See fixed Tenerife transfer prices'
+                },
+                AGP: {
+                    guide: 'malaga',
+                    href: '/guides/malaga/',
+                    title: 'Arriving at Málaga (AGP)?',
+                    subtitle: '€1.80 C1 train outside T3, Marbella Avanza bus & Uber.',
+                    esimTitle: 'Spain eSIM for Málaga Arrival',
+                    esimBadge: 'AGP · Costa del Sol Data',
+                    esimDesc: 'EU/EEA SIMs normally roam free across Spain — UK, US and non-EU visitors can add a prepaid Spain eSIM for C1 rail schedules, Avanza tickets and Uber.',
+                    esimCta: 'Check Spain eSIM plans',
+                    taxiTitle: 'Málaga & Marbella (AGP) Transfer',
+                    taxiBadge: 'AGP · Fixed quote',
+                    taxiDesc: 'Cercanías C1 rail stops in Fuengirola without reaching Marbella. Pre-book an upfront transfer straight from T3 to Marbella, Estepona or Nerja.',
+                    taxiCta: 'See fixed Málaga transfer prices'
                 }
             };
             const guideInfo = ARRIVAL_GUIDES[f.arr_iata];

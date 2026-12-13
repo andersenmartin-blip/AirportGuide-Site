@@ -36,6 +36,7 @@
             'dubai_guide', 'jfk_guide', 'bangkok_guide', 'tokyo_guide',
             'istanbul_guide', 'cancun_guide', 'marrakech_guide', 'antalya_guide',
             'bali_guide', 'phuket_guide', 'lax_guide', 'hurghada_guide',
+            'punta_cana_guide', 'sharm_guide', 'tenerife_guide', 'malaga_guide',
             'guides_hub', 'flight_result'
         ].includes(context.placement) ? context.placement : 'site';
         const airport = /^[A-Z]{3}$/.test(context.airport || '') ? context.airport.toLowerCase() : 'general';
